@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="402" viewBox="0 0 1280 402" role="img" aria-labelledby="heading">
+  <title id="heading">Reefbound</title>
+  <defs>
+    <linearGradient id="water" x2=".25" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#1c7381"/><stop offset="1" stop-color="#061d38"/></linearGradient>
+    <linearGradient id="fish" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#9dffd7"/><stop offset="1" stop-color="#3ba898"/></linearGradient>
+    <pattern id="bubbles" width="183" height="131" patternUnits="userSpaceOnUse"><g fill="#aff4ef" opacity=".28"><circle cx="21" cy="28" r="2"/><circle cx="64" cy="79" r="2.5"/><circle cx="151" cy="35" r="1.5"/><circle cx="125" cy="99" r="3"/><circle cx="75" cy="115" r="1.4"/></g></pattern>
+    <clipPath id="frame"><rect width="1280" height="402" rx="20"/></clipPath>
+    <g id="minnow"><path d="m-31 0-23-15v30zm0 0C-15-25 22-24 42 0 22 24-15 25-31 0Z"/><circle cx="24" cy="-3" r="3" fill="#16364b"/></g>
+    <g id="kelp" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"><path d="M0 0q-14-53 6-101M-6-28q-22-14-25-38M-4-51q23-13 31-34M17 0q-4-20 19-46M-18 0q-6-30-39-45"/></g>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1280" height="402" fill="url(#water)"/>
+    <g fill="#adfff1" opacity=".08"><path d="M23 0h64l159 352-71-40z"/><path d="M362 0h99l137 342-109-56z"/><path d="M594 0h94l176 351-102-50z"/><path d="M881 0h111l169 314-98-29z"/><path d="M1062 0h119l150 335-126-36z"/></g>
+    <rect width="1280" height="402" fill="url(#bubbles)"/>
+    <g fill="none" stroke="#a8fff2" stroke-opacity=".19" stroke-width="2"><path d="M0 60q100 15 207-2t254 4m554 5q141 18 265-8"/><path d="M0 76q97 15 144 3m982 0q83 10 154-2"/></g>
+    <path d="M0 330q135-33 258 1t235 5 263-2 268-3 256-11v82H0z" fill="#0b3b4d"/>
+    <path d="M0 365q168 17 289-9t300 7 309-10 382 24v25H0z" fill="#08283d"/>
+    <g color="#1c5b62"><use href="#kelp" x="81" y="364"/><use href="#kelp" x="268" y="366"/><use href="#kelp" x="687" y="384"/><use href="#kelp" x="1216" y="367"/></g>
+    <g color="#27696c"><use href="#kelp" x="1141" y="400"/><use href="#kelp" x="580" y="415"/><use href="#kelp" x="22" y="415"/></g>
+    <g fill="#80c8bb" opacity=".57"><use href="#minnow" transform="translate(733 104) scale(.48)"/><use href="#minnow" transform="translate(1109 269) scale(.5)"/><use href="#minnow" transform="translate(1164 240) scale(.32)"/><use href="#minnow" transform="translate(1196 115) scale(.29)"/><use href="#minnow" transform="translate(767 295) scale(.28)"/></g>
+    <circle cx="958" cy="202" r="132" fill="#67eadd" opacity=".10"/>
+    <circle cx="958" cy="202" r="132" fill="none" stroke="#95f6dc" stroke-opacity=".27" stroke-width="2"/>
+    <g transform="translate(960 203) rotate(-12)">
+      <path d="m-69 0-88-59 18 55-18 60 88-50zm29-42 22-58 54 65z" fill="#3bad9d"/>
+      <path d="M-88 0C-45-77 71-78 125-1 71 76-45 77-88 0Z" fill="url(#fish)"/>
+      <path d="m-15-4-42 49 71-16z" fill="#3bafa0"/>
+      <path d="M102 31q-17 3-26-4" fill="none" stroke="#206e6b" stroke-linecap="round" stroke-width="3"/>
+      <circle cx="65" cy="-17" r="15" fill="#f2ffef"/><circle cx="70" cy="-17" r="8" fill="#103346"/>
+    </g>
+    <text x="73" y="192" font-family="Segoe UI, Verdana, sans-serif" font-size="91" font-weight="800" letter-spacing="3" fill="#e4fff2">REEFBOUND</text>
+    <text x="81" y="239" font-family="Segoe UI, Verdana, sans-serif" font-size="23" letter-spacing="2" fill="#adf0dc">A FISH-GROWTH ARCADE GAME</text>
+  </g>
+</svg>
