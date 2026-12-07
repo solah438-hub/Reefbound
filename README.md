@@ -17,7 +17,7 @@
   <a href="https://github.com/solah438-hub/Reefbound/releases">Release notes</a>
 </p>
 
-## Screenshots from Reefbound 0.3.0
+## Screenshots from Reefbound 0.3.1
 
 > [!NOTE]
 > **Early-build screenshots**
@@ -26,14 +26,17 @@
 
 | Sunlit Reef | Lantern Trench |
 | --- | --- |
-| ![Sunlit Reef during a feeding frenzy, with a school of yellow fish and an eastbound current](docs/reef-0.3.png) | ![Lantern Trench with luminous coral, a westbound current, and a vent warning](docs/trench-0.3.png) |
+| ![Sunlit Reef during a feeding frenzy, with a school of yellow fish and an eastbound current](docs/reef-0.3.1.png) | ![Lantern Trench with luminous coral, a westbound current, and a vent warning](docs/trench-0.3.1.png) |
 
-![Reefbound title screen showing Campaign, Trials, Journal, Settings, and Check for updates](docs/title-0.3.png)
+| Title screen | Evolution choices |
+| --- | --- |
+| ![Translucent title menu with animated waves and the painted Reef Darter](docs/title-0.3.1.png) | ![Dash, Suction, and Ink previews for the Reef Darter](docs/evolution-0.3.1.png) |
 
 ## Playable now
 
 | Feature | What you can do |
 | --- | --- |
+| **Painted fish and animated menus** | Every player fish, prey type, and hunter has its own silhouette. The three playable fish each have distinct Dash, Suction, and Ink forms to preview before evolving. Transparent menus and buttons carry moving wave patterns. |
 | **Eat and grow** | Follow the pale marks to find edible prey. Catch enough fish to grow, then hunt newly edible larger fish to advance. |
 | **Living schools and hunters** | Watch schools scatter and regroup. Hunters stalk, intercept, and hunt other fish. Use shelter or Ink to break pursuit. |
 | **Combos and Frenzy** | Chain quick bites for bigger scores. Frenzy briefly boosts speed, bite reach, and points. |
@@ -58,7 +61,7 @@
 
 The updater contacts the public GitHub Releases feed only for checks and downloads. It verifies the installer against GitHub’s SHA-256 digest before applying the update and reopening Reefbound. Gameplay, settings, saves, and trial records are all local.
 
-**Settings** offers Low, Balanced, and High graphics, 30/60/120 FPS or uncapped output, VSync, fullscreen, reduced motion, and independent volume controls. Low uses a fixed-resolution viewport and lighter decorative effects. Gameplay timing is independent of the rendering frame cap.
+**Settings** offers Low, Balanced, and High graphics, 30/60/120 FPS or uncapped output, VSync, fullscreen, reduced motion, and independent volume controls. Reduced Motion also freezes decorative menu waves. Low uses a fixed-resolution viewport and lighter decorative effects. Gameplay timing is independent of the rendering frame cap.
 
 ## Upcoming roadmap
 
