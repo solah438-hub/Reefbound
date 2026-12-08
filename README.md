@@ -2,23 +2,25 @@
 
 # Reefbound
 
-Eat smaller fish, grow through the food chain, and dodge the hunters. **Reefbound 0.5.0** is an offline underwater arcade game in active development for **Windows 11 x64**. Only the title-screen updater connects to the internet.
+Eat smaller fish, grow through the food chain, and dodge the hunters. **Reefbound 0.6.0** is an offline underwater arcade game in active development for **Windows 11 x64**. Only the title-screen updater connects to the internet.
 
 [Download the Windows installer](https://github.com/solah438-hub/Reefbound/releases/latest/download/Reefbound-Setup-x64.exe) · [Release notes](https://github.com/solah438-hub/Reefbound/releases) · [Report an issue](https://github.com/solah438-hub/Reefbound/issues)
 
 > [!NOTE]
-> **Early-build screenshots.** These images show Reefbound 0.5.0. The art, interface, and game balance are still in development.
+> **Early-build screenshots.** The art, interface, and game balance are still in development. The gallery includes images from versions 0.5.0 and 0.6.0.
 
-| Campaign chart | Ironjaw telegraphing a charge |
+| Campaign chart and star ratings | Ironjaw’s broadside warning |
 | --- | --- |
-| ![Galleon Graveyard campaign chart with 15 stages](docs/campaign-0.5.png) | ![Ironjaw boss and marked attack lane in Galleon Graveyard](docs/ironjaw-0.5.png) |
-| **Moonstone Grotto** | **Graphics and audio settings** |
-| ![Moonstone Grotto pearl mission](docs/grotto-0.5.png) | ![Independent lighting, reflection, frame cap, and audio controls](docs/settings-0.5.png) |
+| ![Sunlit Reef chart with stage stars](docs/campaign-0.6.png) | ![An Ironjaw broadside marked across the arena](docs/broadside-0.6.png) |
+| **Time Attack** | **Challenge board** |
+| ![Time Attack habitat picker and local high score](docs/time-attack-0.6.png) | ![Broadside Duel challenge rules and personal time](docs/challenges-0.6.png) |
 
 <details>
-<summary>Sunlit Reef chart, title screen, replay modes, and controller setup</summary>
+<summary>Stage results, power-ups, and more screenshots</summary>
 
-![Sunlit Reef’s painted overview and pearl route](docs/chart-reef-0.5.png)
+![Stage results with three stars and a hidden objective](docs/stars-0.6.png)
+![Collectible power-ups and a timed effect in Moonstone Grotto](docs/powerups-0.6.png)
+![Display and audio settings](docs/settings-0.5.png)
 
 ![Reefbound title with animated ocean-glass menus](docs/title-0.5.png)
 ![Classic Arcade, Survival, and Tide Trials](docs/replay-0.5.png)
@@ -28,7 +30,9 @@ Eat smaller fish, grow through the food chain, and dodge the hunters. **Reefboun
 
 ## Campaign
 
-Explore **Sunlit Reef**, **Kelp Forest**, **Lantern Trench**, **Galleon Graveyard**, and **Moonstone Grotto**. Follow numbered pearls across a painted overhead chart for each habitat. Larger medallions mark boss fights. Each habitat has 15 stages with feeding, pearl routes, bite chains, timed growth, and boss stages at 5, 10, and 15. Dodge the marked attack lane, then use a critical bite while the boss is exposed. Clearing each boss opens a timed **Pearl Rush** bonus stage.
+Explore **Sunlit Reef**, **Kelp Forest**, **Lantern Trench**, **Galleon Graveyard**, and **Moonstone Grotto**. Follow numbered pearls across a painted overhead chart for each habitat. Larger medallions mark boss fights. Each habitat has 15 stages with feeding, pearl routes, bite chains, timed growth, and boss stages at 5, 10, and 15. Dodge pressure blasts, feints, vent fields, broadsides, and paired charges. Use a critical bite when armor is exposed. Clearing each boss opens a timed **Pearl Rush** bonus stage.
+
+Each stage offers up to three stars. Earn one for clearing it, one for meeting the target time, and one for keeping every heart. The chart keeps your best rating and reveals hidden objectives as you discover them. Pick up Bubble Shield, Mega Bite, Pearl Magnet, Turbo Swim, Time Slow, or Electric Shock during a dive.
 
 Choose **Relaxed**, **Classic**, or **Expert** for different heart counts, growth targets, predator speed, and warning windows. Campaign milestones unlock new player fish and cosmetic finishes. The Reef Darter, Kelp Skipper, and Lantern Glider have their own signatures and painted Dash, Suction, and Ink evolutions.
 
@@ -36,6 +40,8 @@ Choose **Relaxed**, **Classic**, or **Expert** for different heart counts, growt
 
 - **Classic Arcade** carries your score and remaining hearts across five feeding dives.
 - **Survival** tests how long you can keep feeding as predator waves intensify.
+- **Time Attack** gives you 90 seconds to rack up points. Each habitat has a repeatable layout and a local high score.
+- **Challenge board** has five timed contracts, including a clean pearl route, a dive with abilities disabled, and a full-size duel against Ironjaw. It records your fastest clears locally.
 - **Tide Trials** use six-digit codes for repeatable 105-second dives. Share the habitat and code to play the same setup offline.
 - **Field Journal** records the fish you catch. Personal records and settings are saved locally.
 
@@ -67,8 +73,7 @@ Use **Settings → Remap controls** for keyboard keys and controller buttons. Mo
 
 ## Coming next
 
-- Tune stage and boss difficulty using playtest results across all five habitats.
-- Expand mission variety, bonus-stage routes, and rewards.
-- Validate frame pacing, display modes, and controls on more Windows 11 systems.
+- Expand campaign objectives, boss arenas, cosmetics, and offline progression.
+- Validate frame pacing, display modes, and controllers on more Windows 11 systems.
 
 <p align="center"><sub>Original fish, ocean artwork, and soundtrack · Built with Godot 4</sub></p>
