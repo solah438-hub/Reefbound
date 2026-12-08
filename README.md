@@ -1,19 +1,19 @@
-<p align="center"><img src="docs/aquarium-tank-0.8.png" alt="Reefbound Aquarium with fish, coral, and a sunlit reef" width="100%"></p>
+<p align="center"><img src="docs/aquarium-lagoon-0.9.png" alt="Sunlit Lagoon with Reefbound’s aquarium toolbar and an open tank view" width="100%"></p>
 
 # Reefbound
 
-Eat smaller fish, grow through the food chain, and dodge the hunters. Build a living collection in the Aquarium with creatures and rewards from your campaign dives. **Reefbound 0.8.0** is an offline underwater arcade and aquarium game in active development for **Windows 11 x64**. Only the title-screen updater connects to the internet.
+Eat smaller fish, grow through the food chain, and dodge the hunters. Build a living collection in the Aquarium with creatures and rewards from your campaign dives. **Reefbound 0.9.0** is an offline underwater arcade and aquarium game in active development for **Windows 11 x64**. Only the title-screen updater connects to the internet.
 
 [Download the Windows installer](https://github.com/solah438-hub/Reefbound/releases/latest/download/Reefbound-Setup-x64.exe) · [Release notes](https://github.com/solah438-hub/Reefbound/releases) · [Report an issue](https://github.com/solah438-hub/Reefbound/issues)
 
 > [!NOTE]
-> **Screenshots are from early builds.** The art, interface, and game balance are still in development. The latest Aquarium screenshots are from 0.8.0.
+> **Screenshots are from early builds.** The art, interface, and game balance are still in development. The latest Aquarium screenshots are from 0.9.0.
 
-| Starter Aquarium | Arrange your tank |
+| Layout studio | Breeding Lab |
 | --- | --- |
-| ![Starter tank setup with independent care options](docs/aquarium-welcome-0.8.png) | ![Live Sunlit aquarium with kelp, coral and fish inventory](docs/aquarium-building-0.8.png) |
-| **Breeding Lab** | **Research and encyclopedia** |
-| ![Aquarium Breeding Lab with two eligible fish](docs/aquarium-breeding-0.8.png) | ![Research unlocks and species observations](docs/aquarium-research-0.8.png) |
+| ![Preview a saved arrangement of owned décor](docs/aquarium-layouts-0.9.png) | ![Parent selection and offspring trait probabilities](docs/aquarium-genetics-0.9.png) |
+
+![Fullscreen aquarium with the controls hidden](docs/aquarium-fullscreen-0.9.png)
 
 | Arctic Waters | Volcanic Depths |
 | --- | --- |
@@ -39,8 +39,10 @@ Eat smaller fish, grow through the food chain, and dodge the hunters. Build a li
 ## Aquarium
 
 - Open **Aquarium** from the title screen to claim a free Sunlit tank in your existing local profile. First-time campaign clears, new stars, and secret discoveries earn coins. Boss clears also award regional coral samples.
-- Stock tanks with campaign fish, hermit crabs, cleaner shrimp, snails, or lantern jellies. Arrange animated plants, shelters, and equipment. Creatures swim, crawl, shelter, graze, or react according to their species and size.
-- Feed and name individual creatures, protect favourites, and pair eligible adults in the **Breeding Lab**. Offspring inherit colour variants and keep their family history. Optional water and veterinary care are configured per tank. You can pause closed-game progress or enable capped progression.
+- The tank fills the Aquarium screen. Open care, layouts, the shop, and breeding from the bottom toolbar. Click a creature to inspect it. Choose **Fullscreen tank** to hide the controls and cursor. Press Esc or click the tank to return.
+- Stock tanks with 25 species, including campaign fish, hermit crabs, cleaner shrimp, snails, and lantern jellies. Every species has its own movement timing and preferred interactions. Cleaner shrimp tend to larger fish, Glass Darters spiral through bubbles, and Frost Sculpins settle near coral.
+- Add a **Shallow Lagoon**, **Lantern Column**, or **Crystal Hexagon**. The Layout studio previews three built-in presets and lets you save your own. Applying a preset uses décor you own and leaves equipment in place.
+- Pair eligible adults in the **Breeding Lab** to see offspring probabilities for colour, markings, and fins. Creature profiles show both colour alleles, visible traits, and family history. Optional water and veterinary care are configured per tank. You can pause closed-game progress or enable capped progression.
 - Document species to finish research, earn tickets from exhibits, and expand to new rooms, tanks, and facilities. Trade with offline buyers, grow coral in a nursery and return it to the campaign, or claim rotating local event rewards. **Photo Studio** saves tank PNGs locally.
 
 ## Campaign
@@ -80,7 +82,7 @@ Each habitat and boss has its own music. Predator approaches, exposed bosses, pe
 | Critical bite | C | X |
 | Pause or resume | Esc or P | Start |
 
-Use **Settings → Remap controls** for keyboard keys and controller buttons. Each mouse movement moves the fish the same distance in game coordinates, up to the arena edge. The cursor hides during steering and returns when you pause, enter a menu, or leave the game window. Hold-to-steer remains available in Settings. **Settings → Accessibility** includes HUD text size, colour and contrast, and English or Spanish interface text.
+Use **Settings → Remap controls** for keyboard keys and controller buttons. Each mouse movement moves the fish the same distance in game coordinates, up to the arena edge. The fish eases into its swimming animation and settles when the mouse stops. The cursor hides during steering and returns when you pause, enter a menu, or leave the game window. Hold-to-steer remains available in Settings. **Settings → Accessibility** includes HUD text size, colour and contrast, and English or Spanish interface text.
 
 ## Install and update
 
@@ -90,8 +92,8 @@ Use **Settings → Remap controls** for keyboard keys and controller buttons. Ea
 
 ## Coming next
 
-- Expand tank layouts, décor presets, and creature-specific interactions.
-- Add deeper genetics, equipment automation, and longer conservation projects.
+- Expand habitat décor sets, equipment automation, and longer conservation projects.
+- Add more species, inspectable behaviour observations, and lineage views.
 - Expand campaign objectives, boss arenas, and late-habitat rewards.
 - Broaden translation coverage and tune accessibility from player feedback.
 - Validate frame pacing, display modes, and controllers on more Windows 11 systems.
