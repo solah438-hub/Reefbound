@@ -1,19 +1,26 @@
-<p align="center"><img src="docs/aquarium-lagoon-0.9.png" alt="Sunlit Lagoon with Reefbound’s aquarium toolbar and an open tank view" width="100%"></p>
+<p align="center"><img src="docs/title-0.10.png" alt="Reefbound title screen with the offline game menu and release panel" width="100%"></p>
 
 # Reefbound
 
-Eat smaller fish, grow through the food chain, and dodge the hunters. Build a living collection in the Aquarium with creatures and rewards from your campaign dives. **Reefbound 0.9.0** is an offline underwater arcade and aquarium game in active development for **Windows 11 x64**. Only the title-screen updater connects to the internet.
+Eat smaller fish, grow through the food chain, and dodge the hunters. Build a living collection in the Aquarium with creatures and rewards from your campaign dives. **Reefbound 0.10.0** is an offline underwater arcade and aquarium game in active development for **Windows 11 x64**. Only the title-screen updater connects to the internet.
 
 [Download the Windows installer](https://github.com/solah438-hub/Reefbound/releases/latest/download/Reefbound-Setup-x64.exe) · [Release notes](https://github.com/solah438-hub/Reefbound/releases) · [Report an issue](https://github.com/solah438-hub/Reefbound/issues)
 
 > [!NOTE]
-> **Screenshots are from early builds.** The art, interface, and game balance are still in development. The latest Aquarium screenshots are from 0.9.0.
+> **Screenshots are from early builds.** The art, interface, and game balance are still in development. The title and Aquarium gallery below are from 0.10.0.
 
-| Layout studio | Breeding Lab |
+![Frontier Reef with new species, coral, glacial rock and volcanic décor](docs/frontier-reef-0.10.png)
+
+| Equipment automation | Coral restoration |
 | --- | --- |
-| ![Preview a saved arrangement of owned décor](docs/aquarium-layouts-0.9.png) | ![Parent selection and offspring trait probabilities](docs/aquarium-genetics-0.9.png) |
+| ![Timed feeder and cleaning drone controls](docs/equipment-0.10.png) | ![Nursery Colony milestone and check-in](docs/coral-restoration-0.10.png) |
 
-![Fullscreen aquarium with the controls hidden](docs/aquarium-fullscreen-0.9.png)
+<details>
+<summary>Kelp Forest with redesigned spiny urchins</summary>
+
+![Painted spiny urchins along a Kelp Forest dive route](docs/kelp-urchins-0.10.png)
+
+</details>
 
 | Arctic Waters | Volcanic Depths |
 | --- | --- |
@@ -40,10 +47,13 @@ Eat smaller fish, grow through the food chain, and dodge the hunters. Build a li
 
 - Open **Aquarium** from the title screen to claim a free Sunlit tank in your existing local profile. First-time campaign clears, new stars, and secret discoveries earn coins. Boss clears also award regional coral samples.
 - The tank fills the Aquarium screen. Open care, layouts, the shop, and breeding from the bottom toolbar. Click a creature to inspect it. Choose **Fullscreen tank** to hide the controls and cursor. Press Esc or click the tank to return.
-- Stock tanks with 25 species, including campaign fish, hermit crabs, cleaner shrimp, snails, and lantern jellies. Every species has its own movement timing and preferred interactions. Cleaner shrimp tend to larger fish, Glass Darters spiral through bubbles, and Frost Sculpins settle near coral.
+- Stock tanks with **32 species**. The newest inhabitants are the Goldcrest Seahorse, Ember Sea Star, Sapphire Ray, Indigo Octopus, Glacier Sea Angel, Copper Crown Lionfish, and Amethyst Urchin. Each has its own movement and preferred interactions.
+- Add sea fans, sea lettuce, ivory branching coral, a barnacled anchor, a glacial shelf, or volcanic chimneys. **Fan Garden** and **Anchor Watch** use the new décor in reusable layouts.
 - Add a **Shallow Lagoon**, **Lantern Column**, or **Crystal Hexagon**. The Layout studio previews three built-in presets and lets you save your own. Applying a preset uses décor you own and leaves equipment in place.
 - Pair eligible adults in the **Breeding Lab** to see offspring probabilities for colour, markings, and fins. Creature profiles show both colour alleles, visible traits, and family history. Optional water and veterinary care are configured per tank. You can pause closed-game progress or enable capped progression.
-- Document species to finish research, earn tickets from exhibits, and expand to new rooms, tanks, and facilities. Trade with offline buyers, grow coral in a nursery and return it to the campaign, or claim rotating local event rewards. **Photo Studio** saves tank PNGs locally.
+- Schedule the feeder by interval and food, run a cleaning drone when water needs it, check water quality, and set daylight, moonlight, or a timed cycle. Change or pause programs per tank. Automatic equipment runs while you view that tank.
+- Restore each habitat through **Coral Fragment**, **Nursery Colony**, and **Reef Bed** projects. The 15- and 35-minute phases pause at a nursery check-in. Boss clears provide the samples and the campaign chart tracks returned coral.
+- Document species, earn exhibit tickets, trade with offline buyers, and expand your facilities. **Photo Studio** saves tank PNGs locally. The pointer changes when inspecting a fish, placing décor, or choosing a feeding spot.
 
 ## Campaign
 
@@ -82,7 +92,7 @@ Each habitat and boss has its own music. Predator approaches, exposed bosses, pe
 | Critical bite | C | X |
 | Pause or resume | Esc or P | Start |
 
-Use **Settings → Remap controls** for keyboard keys and controller buttons. Each mouse movement moves the fish the same distance in game coordinates, up to the arena edge. The fish eases into its swimming animation and settles when the mouse stops. The cursor hides during steering and returns when you pause, enter a menu, or leave the game window. Hold-to-steer remains available in Settings. **Settings → Accessibility** includes HUD text size, colour and contrast, and English or Spanish interface text.
+Use **Settings → Remap controls** for keyboard keys and controller buttons. Mouse movements keep their full distance in game coordinates. Underwater currents add drift with every control method, including mouse steering. The fish eases visually at starts and stops, and releasing hold-to-steer ends the input immediately. The cursor hides during steering and returns when you pause, enter a menu, or leave the game window. Hold-to-steer remains available in Settings. **Settings → Accessibility** includes HUD text size, colour and contrast, and English or Spanish interface text.
 
 ## Install and update
 
@@ -92,7 +102,7 @@ Use **Settings → Remap controls** for keyboard keys and controller buttons. Ea
 
 ## Coming next
 
-- Expand habitat décor sets, equipment automation, and longer conservation projects.
+- Expand equipment presets, coral collections, and habitat exhibit goals.
 - Add more species, inspectable behaviour observations, and lineage views.
 - Expand campaign objectives, boss arenas, and late-habitat rewards.
 - Broaden translation coverage and tune accessibility from player feedback.
