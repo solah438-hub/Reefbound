@@ -1,26 +1,21 @@
-<p align="center"><img src="docs/title-0.10.png" alt="Reefbound title screen with the offline game menu and release panel" width="100%"></p>
+<p align="center"><img src="docs/title-0.11.png" alt="Reefbound title screen with the offline game menu and release panel" width="100%"></p>
 
 # Reefbound
 
-Eat smaller fish, grow through the food chain, and dodge the hunters. Build a living collection in the Aquarium with creatures and rewards from your campaign dives. **Reefbound 0.10.0** is an offline underwater arcade and aquarium game in active development for **Windows 11 x64**. Only the title-screen updater connects to the internet.
+Eat smaller fish, grow through the food chain, and dodge the hunters. Build a living collection in the Aquarium with creatures and rewards from your campaign dives. **Reefbound 0.11.0** is an offline underwater arcade and aquarium game in active development for **Windows 11 x64**. Only the title-screen updater connects to the internet.
 
 [Download the Windows installer](https://github.com/solah438-hub/Reefbound/releases/latest/download/Reefbound-Setup-x64.exe) · [Release notes](https://github.com/solah438-hub/Reefbound/releases) · [Report an issue](https://github.com/solah438-hub/Reefbound/issues)
 
 > [!NOTE]
-> **Screenshots are from early builds.** The art, interface, and game balance are still in development. The title and Aquarium gallery below are from 0.10.0.
+> **Screenshots are from early builds.** The art, interface, and game balance are still in development. The title and Aquarium gallery below are from 0.11.0.
 
-![Frontier Reef with new species, coral, glacial rock and volcanic décor](docs/frontier-reef-0.10.png)
-
-| Equipment automation | Coral restoration |
+| Sunlit Coral Gallery | Arctic Glass Garden |
 | --- | --- |
-| ![Timed feeder and cleaning drone controls](docs/equipment-0.10.png) | ![Nursery Colony milestone and check-in](docs/coral-restoration-0.10.png) |
-
-<details>
-<summary>Kelp Forest with redesigned spiny urchins</summary>
-
-![Painted spiny urchins along a Kelp Forest dive route](docs/kelp-urchins-0.10.png)
-
-</details>
+| ![Sunlit Gallery with warm-shaded corals, fish and decorations](docs/coral-gallery-0.11.png) | ![An Arctic aquarium with a shared cool palette on the fish and décor](docs/arctic-aquarium-0.11.png) |
+| **Equipment presets** | **Habitat exhibits** |
+| ![Equipment program presets and the controls for saving a custom setup](docs/equipment-presets-0.11.png) | ![Sunlit habitat exhibit with a native-species and coral checklist](docs/habitat-exhibits-0.11.png) |
+| **Coral Collection** | **Underwater lighting** |
+| ![Collectible coral varieties and habitat unlocks](docs/coral-collection-0.11.png) | ![Campaign dive under softened water caustics and light shafts](docs/underwater-lighting-0.11.png) |
 
 | Arctic Waters | Volcanic Depths |
 | --- | --- |
@@ -51,8 +46,9 @@ Eat smaller fish, grow through the food chain, and dodge the hunters. Build a li
 - Add sea fans, sea lettuce, ivory branching coral, a barnacled anchor, a glacial shelf, or volcanic chimneys. **Fan Garden** and **Anchor Watch** use the new décor in reusable layouts.
 - Add a **Shallow Lagoon**, **Lantern Column**, or **Crystal Hexagon**. The Layout studio previews three built-in presets and lets you save your own. Applying a preset uses décor you own and leaves equipment in place.
 - Pair eligible adults in the **Breeding Lab** to see offspring probabilities for colour, markings, and fins. Creature profiles show both colour alleles, visible traits, and family history. Optional water and veterinary care are configured per tank. You can pause closed-game progress or enable capped progression.
-- Schedule the feeder by interval and food, run a cleaning drone when water needs it, check water quality, and set daylight, moonlight, or a timed cycle. Change or pause programs per tank. Automatic equipment runs while you view that tank.
-- Restore each habitat through **Coral Fragment**, **Nursery Colony**, and **Reef Bed** projects. The 15- and 35-minute phases pause at a nursery check-in. Boss clears provide the samples and the campaign chart tracks returned coral.
+- Schedule feeding, cleaning, and lighting with **Reef Care**, **Moonlight Display**, and **Nursery Rounds**, or save your own equipment preset. A preset applies to equipment already fitted and enabled in the tank. Automatic equipment runs while you view that tank.
+- Restore each habitat through **Coral Fragment**, **Nursery Colony**, and **Reef Bed** projects. Return the first fragment to unlock that habitat’s collectible coral where available. **Coral Collection** keeps track of six new varieties.
+- Open an exhibit to see its habitat checklist. Each of the seven habitats has a one-time award for showing its featured creature, a set of native species, and a matching coral.
 - Document species, earn exhibit tickets, trade with offline buyers, and expand your facilities. **Photo Studio** saves tank PNGs locally. The pointer changes when inspecting a fish, placing décor, or choosing a feeding spot.
 
 ## Campaign
@@ -94,6 +90,8 @@ Each habitat and boss has its own music. Predator approaches, exposed bosses, pe
 
 Use **Settings → Remap controls** for keyboard keys and controller buttons. Mouse movements keep their full distance in game coordinates. Underwater currents add drift with every control method, including mouse steering. The fish eases visually at starts and stops, and releasing hold-to-steer ends the input immediately. The cursor hides during steering and returns when you pause, enter a menu, or leave the game window. Hold-to-steer remains available in Settings. **Settings → Accessibility** includes HUD text size, colour and contrast, and English or Spanish interface text.
 
+The interface uses locally bundled **Atkinson Hyperlegible** and **Barlow Semi Condensed**. Larger headings, stronger button contrast, and clear focus outlines carry through the menus and dive HUD. Aquarium palettes link the water shading, fish, and props to the active habitat. [Atkinson Hyperlegible](https://github.com/google/fonts/tree/main/ofl/atkinsonhyperlegible) · [Barlow Semi Condensed](https://github.com/google/fonts/tree/main/ofl/barlowsemicondensed)
+
 ## Install and update
 
 1. Run **Reefbound-Setup-x64.exe** from GitHub Releases. The installer is unsigned.
@@ -102,7 +100,7 @@ Use **Settings → Remap controls** for keyboard keys and controller buttons. Mo
 
 ## Coming next
 
-- Expand equipment presets, coral collections, and habitat exhibit goals.
+- Add more coral unlocks, equipment combinations, and repeatable exhibit goals.
 - Add more species, inspectable behaviour observations, and lineage views.
 - Expand campaign objectives, boss arenas, and late-habitat rewards.
 - Broaden translation coverage and tune accessibility from player feedback.
