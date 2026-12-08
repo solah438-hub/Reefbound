@@ -1,13 +1,19 @@
-<p align="center"><img src="docs/reefbound-banner-0.5.png" alt="Reefbound, five habitats in one underwater arcade campaign" width="100%"></p>
+<p align="center"><img src="docs/aquarium-tank-0.8.png" alt="Reefbound Aquarium with fish, coral, and a sunlit reef" width="100%"></p>
 
 # Reefbound
 
-Eat smaller fish, grow through the food chain, and dodge the hunters. **Reefbound 0.7.0** is an offline underwater arcade game in active development for **Windows 11 x64**. Only the title-screen updater connects to the internet.
+Eat smaller fish, grow through the food chain, and dodge the hunters. Build a living collection in the Aquarium with creatures and rewards from your campaign dives. **Reefbound 0.8.0** is an offline underwater arcade and aquarium game in active development for **Windows 11 x64**. Only the title-screen updater connects to the internet.
 
 [Download the Windows installer](https://github.com/solah438-hub/Reefbound/releases/latest/download/Reefbound-Setup-x64.exe) · [Release notes](https://github.com/solah438-hub/Reefbound/releases) · [Report an issue](https://github.com/solah438-hub/Reefbound/issues)
 
 > [!NOTE]
-> **Early-build screenshots.** The art, interface, and game balance are still in development. The gallery includes images from versions 0.5.0 through 0.7.0.
+> **Screenshots are from early builds.** The art, interface, and game balance are still in development. The latest Aquarium screenshots are from 0.8.0.
+
+| Starter Aquarium | Arrange your tank |
+| --- | --- |
+| ![Starter tank setup with independent care options](docs/aquarium-welcome-0.8.png) | ![Live Sunlit aquarium with kelp, coral and fish inventory](docs/aquarium-building-0.8.png) |
+| **Breeding Lab** | **Research and encyclopedia** |
+| ![Aquarium Breeding Lab with two eligible fish](docs/aquarium-breeding-0.8.png) | ![Research unlocks and species observations](docs/aquarium-research-0.8.png) |
 
 | Arctic Waters | Volcanic Depths |
 | --- | --- |
@@ -29,6 +35,13 @@ Eat smaller fish, grow through the food chain, and dodge the hunters. **Reefboun
 ![Keyboard and controller remapping](docs/controls-0.5.png)
 
 </details>
+
+## Aquarium
+
+- Open **Aquarium** from the title screen to claim a free Sunlit tank in your existing local profile. First-time campaign clears, new stars, and secret discoveries earn coins. Boss clears also award regional coral samples.
+- Stock tanks with campaign fish, hermit crabs, cleaner shrimp, snails, or lantern jellies. Arrange animated plants, shelters, and equipment. Creatures swim, crawl, shelter, graze, or react according to their species and size.
+- Feed and name individual creatures, protect favourites, and pair eligible adults in the **Breeding Lab**. Offspring inherit colour variants and keep their family history. Optional water and veterinary care are configured per tank. You can pause closed-game progress or enable capped progression.
+- Document species to finish research, earn tickets from exhibits, and expand to new rooms, tanks, and facilities. Trade with offline buyers, grow coral in a nursery and return it to the campaign, or claim rotating local event rewards. **Photo Studio** saves tank PNGs locally.
 
 ## Campaign
 
@@ -67,7 +80,7 @@ Each habitat and boss has its own music. Predator approaches, exposed bosses, pe
 | Critical bite | C | X |
 | Pause or resume | Esc or P | Start |
 
-Use **Settings → Remap controls** for keyboard keys and controller buttons. Moving the mouse faster swims faster up to your fish's speed limit. The cursor hides during mouse steering and returns when you pause, enter a menu, or leave the game window. Use the mouse sensitivity setting or hold left-click if you prefer. **Settings → Accessibility** includes HUD text size, colour and contrast, and English or Spanish interface text.
+Use **Settings → Remap controls** for keyboard keys and controller buttons. Each mouse movement moves the fish the same distance in game coordinates, up to the arena edge. The cursor hides during steering and returns when you pause, enter a menu, or leave the game window. Hold-to-steer remains available in Settings. **Settings → Accessibility** includes HUD text size, colour and contrast, and English or Spanish interface text.
 
 ## Install and update
 
@@ -77,6 +90,8 @@ Use **Settings → Remap controls** for keyboard keys and controller buttons. Mo
 
 ## Coming next
 
+- Expand tank layouts, décor presets, and creature-specific interactions.
+- Add deeper genetics, equipment automation, and longer conservation projects.
 - Expand campaign objectives, boss arenas, and late-habitat rewards.
 - Broaden translation coverage and tune accessibility from player feedback.
 - Validate frame pacing, display modes, and controllers on more Windows 11 systems.
