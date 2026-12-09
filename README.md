@@ -4,7 +4,7 @@
 
 Eat smaller fish, grow through the food chain, and dodge the hunters. Build a living collection in the Aquarium with creatures and rewards from your campaign dives. **Reefbound** is an offline underwater arcade and aquarium game in active development. **Windows 11 x64** is the main release and **Android** is available as a landscape touch preview. Only the title-screen updater connects to the internet.
 
-[Download Windows 0.12.1](https://github.com/solah438-hub/Reefbound/releases/latest/download/Reefbound-Setup-x64.exe) · [Download Android preview 0.1.1](https://github.com/solah438-hub/Reefbound/releases/download/android-v0.1.1/Reefbound-Android.apk) · [Release notes](https://github.com/solah438-hub/Reefbound/releases) · [Report an issue](https://github.com/solah438-hub/Reefbound/issues)
+[Download Windows 0.12.1](https://github.com/solah438-hub/Reefbound/releases/latest/download/Reefbound-Setup-x64.exe) · [Download Android preview 0.1.3](https://github.com/solah438-hub/Reefbound/releases/download/android-v0.1.3/Reefbound-Android.apk) · [Release notes](https://github.com/solah438-hub/Reefbound/releases) · [Report an issue](https://github.com/solah438-hub/Reefbound/issues)
 
 > [!NOTE]
 > **Screenshots are from early builds.** The art, interface, and game balance are still in development. The title, opening dive, starter Aquarium, and Daily Challenge Archive below are from 0.12.0.
@@ -109,7 +109,14 @@ The interface uses locally bundled **Atkinson Hyperlegible** and **Barlow Semi C
 
 - Drag to swim in Sunlit Reef Stage 01. Use the on-screen buttons for abilities and pause.
 - Set up your first Aquarium, choose and feed a resident, and browse the habitat goal. Layouts and other tools are in the Aquarium toolbar and More menu.
+- ARM64 retains game audio. Sound is disabled in the Android x86-64 build as a compatibility workaround for the emulator’s native audio driver.
 - Android profiles are stored on the device. **Check for updates** looks for signed Android releases on GitHub. Follow the Android install confirmation when updating.
+
+| Touch controls in Sunlit Reef | First meal in the starter Aquarium |
+| --- | --- |
+| ![Android preview dive with touch abilities and first-dive guidance](docs/android-touch-dive.png) | ![Android preview tank after feeding a Gold Sprat](docs/android-starter-aquarium.png) |
+
+![Android preview Changelog with bundled release notes](docs/android-changelog.png)
 
 ## Install and update
 
