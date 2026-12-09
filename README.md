@@ -1,13 +1,21 @@
-<p align="center"><img src="docs/title-0.11.png" alt="Reefbound title screen with the offline game menu and release panel" width="100%"></p>
+<p align="center"><img src="docs/title-0.12.png" alt="Reefbound title screen with the offline game menu and release panel" width="100%"></p>
 
 # Reefbound
 
-Eat smaller fish, grow through the food chain, and dodge the hunters. Build a living collection in the Aquarium with creatures and rewards from your campaign dives. **Reefbound 0.11.0** is an offline underwater arcade and aquarium game in active development for **Windows 11 x64**. Only the title-screen updater connects to the internet.
+Eat smaller fish, grow through the food chain, and dodge the hunters. Build a living collection in the Aquarium with creatures and rewards from your campaign dives. **Reefbound 0.12.0** is an offline underwater arcade and aquarium game in active development for **Windows 11 x64**. Only the title-screen updater connects to the internet.
 
 [Download the Windows installer](https://github.com/solah438-hub/Reefbound/releases/latest/download/Reefbound-Setup-x64.exe) · [Release notes](https://github.com/solah438-hub/Reefbound/releases) · [Report an issue](https://github.com/solah438-hub/Reefbound/issues)
 
 > [!NOTE]
-> **Screenshots are from early builds.** The art, interface, and game balance are still in development. The title and Aquarium gallery below are from 0.11.0.
+> **Screenshots are from early builds.** The art, interface, and game balance are still in development. The title, opening dive, starter Aquarium, and Daily Challenge Archive below are from 0.12.0.
+
+| First dive in Sunlit Reef | Hunter charge warning |
+| --- | --- |
+| ![Sunlit Reef stage one with a clear lane of ringed prey and a swimming prompt](docs/sunlit-first-dive-0.12.png) | ![The first hunter marking the path of its charge](docs/sunlit-predator-0.12.png) |
+| **Choose a first resident** | **Feed the starter tank** |
+| ![Starter Aquarium with tank naming and resident choice](docs/aquarium-starter-0.12.png) | ![Sunlit tank with food drifting in front of a Gold Sprat and a shortcut to its habitat goal](docs/aquarium-fed-0.12.png) |
+| **Return to the Aquarium** | **Daily Challenge Archive** |
+| ![Aquarium time-setting summary after returning to a saved tank](docs/aquarium-return-0.12.png) | ![Offline date picker with its selected habitat, objective, and score status](docs/daily-archive-0.12.png) |
 
 | Sunlit Coral Gallery | Arctic Glass Garden |
 | --- | --- |
@@ -40,7 +48,8 @@ Eat smaller fish, grow through the food chain, and dodge the hunters. Build a li
 
 ## Aquarium
 
-- Open **Aquarium** from the title screen to claim a free Sunlit tank in your existing local profile. First-time campaign clears, new stars, and secret discoveries earn coins. Boss clears also award regional coral samples.
+- Open **Aquarium** to claim a free Sunlit tank and choose a Gold Sprat, Scarlet Cleaner, or Goldcrest Seahorse. Serve its included first meal and open the habitat goal to find residents or work toward the matching coral. Configure optional advanced care from the tank controls.
+- **Continue** remembers the last committed campaign stage or Aquarium tank in each local profile. Returning to the Aquarium shows the tank’s away-time setting, newly hatched broods, and coral projects ready for care. First-time campaign clears, stars, and secret discoveries earn coins. A new boss coral sample links directly to its restoration region.
 - The tank fills the Aquarium screen. Open care, layouts, the shop, and breeding from the bottom toolbar. Click a creature to inspect it. Choose **Fullscreen tank** to hide the controls and cursor. Press Esc or click the tank to return.
 - Stock tanks with **32 species**. The newest inhabitants are the Goldcrest Seahorse, Ember Sea Star, Sapphire Ray, Indigo Octopus, Glacier Sea Angel, Copper Crown Lionfish, and Amethyst Urchin. Each has its own movement and preferred interactions.
 - Add sea fans, sea lettuce, ivory branching coral, a barnacled anchor, a glacial shelf, or volcanic chimneys. **Fan Garden** and **Anchor Watch** use the new décor in reusable layouts.
@@ -52,6 +61,8 @@ Eat smaller fish, grow through the food chain, and dodge the hunters. Build a li
 - Document species, earn exhibit tickets, trade with offline buyers, and expand your facilities. **Photo Studio** saves tank PNGs locally. The pointer changes when inspecting a fish, placing décor, or choosing a feeding spot.
 
 ## Campaign
+
+On a fresh profile, **Play** opens Sunlit Reef Stage 01. Swim into ringed prey to eat and grow. The first hunter arrives after three bites and signals its charge, active attack, and recovery. Results give you **Next stage** after a clear and **Retry** after a loss. The campaign chart is available from the title screen.
 
 Explore **Sunlit Reef**, **Kelp Forest**, **Lantern Trench**, **Galleon Graveyard**, **Moonstone Grotto**, **Arctic Waters**, and **Volcanic Depths**. The last two bring the campaign to **105 stages**, with freezing pockets, thermal plumes, migrating schools, and territorial predators. Get close to the rare Polar Glassfin or Ember Dragonfish to log a sighting. Follow numbered pearls across a painted overhead chart for each habitat. Larger medallions mark boss fights. Each habitat has 15 stages with feeding, pearl routes, bite chains, timed growth, and boss stages at 5, 10, and 15. Dodge pressure blasts, feints, vent fields, broadsides, and paired charges. Use a critical bite when armor is exposed. Clearing each boss opens a timed **Pearl Rush** bonus stage.
 
@@ -67,7 +78,8 @@ Choose **Relaxed**, **Classic**, or **Expert** for different heart counts, growt
 - **Challenge board** has five timed contracts, including a clean pearl route, a dive with abilities disabled, and a full-size duel against Ironjaw. It records your fastest clears locally.
 - **Tide Trials** use six-digit codes for repeatable 105-second dives. Share the habitat and code to play the same setup offline.
 - **Boss Rush** links seven boss fights with a shared life pool. **Predator Mode** starts at full size and challenges you to feed before hunger catches up.
-- **Relaxed Aquarium** is a peaceful wildlife-viewing mode. **Endless Ocean** moves your fish into a new habitat every 45 seconds. **Daily Challenge** rotates locally using the device's calendar.
+- **Relaxed Aquarium** is a peaceful wildlife-viewing mode. **Endless Ocean** moves your fish into a new habitat every 45 seconds. **Daily Challenge** rotates locally using the device’s calendar.
+- The **Daily Challenge Archive** in **Ocean modes** lets you replay the last 14 local calendar dates and older dates recorded on your profile. Each archived date keeps its route and objective. Results compare your score with your previous personal best.
 - The **Field Journal** tracks fish catches and rare discoveries. The **Dive Log** shows achievements, statistics, stars, secrets, and bonus-stage completion. **Local profiles** keep separate progress and can restore the previous verified snapshot.
 
 ## Graphics, audio, and controls
@@ -103,7 +115,8 @@ The interface uses locally bundled **Atkinson Hyperlegible** and **Barlow Semi C
 - Add more coral unlocks, equipment combinations, and repeatable exhibit goals.
 - Add more species, inspectable behaviour observations, and lineage views.
 - Expand campaign objectives, boss arenas, and late-habitat rewards.
-- Broaden translation coverage and tune accessibility from player feedback.
+- Playtest the opening dive and starter tank with new players, then tune guidance and accessibility from their feedback.
+- Broaden translation coverage and refine replay and progression menus.
 - Validate frame pacing, display modes, and controllers on more Windows 11 systems.
 
 <p align="center"><sub>Original fish, ocean artwork, and soundtrack · Built with Godot 4</sub></p>
