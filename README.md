@@ -2,9 +2,9 @@
 
 # Reefbound
 
-Eat smaller fish, grow through the food chain, and dodge the hunters. Build a living collection in the Aquarium with creatures and rewards from your campaign dives. **Reefbound 0.12.0** is an offline underwater arcade and aquarium game in active development for **Windows 11 x64**. Only the title-screen updater connects to the internet.
+Eat smaller fish, grow through the food chain, and dodge the hunters. Build a living collection in the Aquarium with creatures and rewards from your campaign dives. **Reefbound** is an offline underwater arcade and aquarium game in active development. **Windows 11 x64** is the main release and **Android** is available as a landscape touch preview. Only the title-screen updater connects to the internet.
 
-[Download the Windows installer](https://github.com/solah438-hub/Reefbound/releases/latest/download/Reefbound-Setup-x64.exe) · [Release notes](https://github.com/solah438-hub/Reefbound/releases) · [Report an issue](https://github.com/solah438-hub/Reefbound/issues)
+[Download Windows 0.12.1](https://github.com/solah438-hub/Reefbound/releases/latest/download/Reefbound-Setup-x64.exe) · [Download Android preview 0.1.1](https://github.com/solah438-hub/Reefbound/releases/download/android-v0.1.1/Reefbound-Android.apk) · [Release notes](https://github.com/solah438-hub/Reefbound/releases) · [Report an issue](https://github.com/solah438-hub/Reefbound/issues)
 
 > [!NOTE]
 > **Screenshots are from early builds.** The art, interface, and game balance are still in development. The title, opening dive, starter Aquarium, and Daily Challenge Archive below are from 0.12.0.
@@ -34,6 +34,7 @@ Eat smaller fish, grow through the food chain, and dodge the hunters. Build a li
 <details>
 <summary>Stage results, power-ups, and more screenshots</summary>
 
+![Offline Windows changelog with release history](docs/windows-changelog-0.12.1.png)
 ![Stage results with three stars and a hidden objective](docs/stars-0.6.png)
 ![Collectible power-ups and a timed effect in Moonstone Grotto](docs/powerups-0.6.png)
 ![Reefbound 0.7.0 display, audio, and controls](docs/settings-0.7.png)
@@ -104,11 +105,19 @@ Use **Settings → Remap controls** for keyboard keys and controller buttons. Mo
 
 The interface uses locally bundled **Atkinson Hyperlegible** and **Barlow Semi Condensed**. Larger headings, stronger button contrast, and clear focus outlines carry through the menus and dive HUD. Aquarium palettes link the water shading, fish, and props to the active habitat. [Atkinson Hyperlegible](https://github.com/google/fonts/tree/main/ofl/atkinsonhyperlegible) · [Barlow Semi Condensed](https://github.com/google/fonts/tree/main/ofl/barlowsemicondensed)
 
+## Android preview
+
+- Drag to swim in Sunlit Reef Stage 01. Use the on-screen buttons for abilities and pause.
+- Set up your first Aquarium, choose and feed a resident, and browse the habitat goal. Layouts and other tools are in the Aquarium toolbar and More menu.
+- Android profiles are stored on the device. **Check for updates** looks for signed Android releases on GitHub. Follow the Android install confirmation when updating.
+
 ## Install and update
 
 1. Run **Reefbound-Setup-x64.exe** from GitHub Releases. The installer is unsigned.
 2. Open **Reefbound** from the Windows Start menu.
 3. For future builds, use **Check for updates → Install update** on the title screen. Reefbound verifies the installer’s SHA-256 digest before running it and then reopens the game.
+
+Use **Changelog** on the title screen to read each platform’s bundled release history offline.
 
 ## Coming next
 
